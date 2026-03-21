@@ -1,0 +1,191 @@
+{
+    // Window settings
+    "window.commandCenter": false,
+    "window.titleBarStyle": "custom",
+    "window.nativeTabs": false,
+    // "window.zoomLevel": 0.4,
+    // Terminal
+    "terminal.integrated.fontFamily": "Lilex",
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.lineHeight": 1.4,
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.cursorStyle": "line",
+    // Editor
+    "editor.fontFamily": "Fira Mono, JetBrainsMono Nerd Font, Jetbrains Mono, Lilex, Menlo, Monaco, 'Courier New', monospace",
+    "editor.fontSize": 15,
+    "editor.lineHeight": 2,
+    "editor.smoothScrolling": true,
+    "editor.cursorSmoothCaretAnimation": "explicit",
+    "editor.mouseWheelZoom": false,
+    "editor.formatOnSave": true,
+    "editor.fontLigatures": true,
+    "editor.codeLensFontSize": 14,
+    "editor.stickyScroll.enabled": true,
+    "editor.scrollbar.vertical": "hidden",
+    "scm.diffDecorations": "gutter",
+    "editor.renderWhitespace": "all",
+    // Files
+    "files.autoSave": "onFocusChange",
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/CVS": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/.idea": true,
+        "**/node_modules": true
+    },
+    // Php Namespace Resolver
+    "phpNamespaceResolver.exclude": "**/node_modules/**", // Exclude glob pattern while finding files
+    "phpNamespaceResolver.autoSort": true, // Auto sort after imports
+    "phpNamespaceResolver.sortOnSave": false, // Auto sort when a file is saved
+    "phpNamespaceResolver.sortMode": "alphabetical", // Sort imports using a 'natural order' algorithm
+    "phpNamespaceResolver.leadingSeparator": true, // Expand class with leading namespace separator
+    "phpNamespaceResolver.removeOnSave": false,
+    "phpNamespaceResolver.autoImportOnSave": false,
+    "phpNamespaceResolver.highlightNotImported": true, // Show warnings for unimported classes
+    "phpNamespaceResolver.highlightNotUsed": true,
+    // Workbench
+    "workbench.list.smoothScrolling": true,
+    "workbench.sideBar.location": "right",
+    "workbench.editor.labelFormat": "short",
+    "workbench.localHistory.maxFileSize": 512,
+    "workbench.activityBar.orientation": "vertical",
+    "workbench.editor.enablePreview": false,
+    "workbench.colorTheme": "Cursor Light",
+    "workbench.iconTheme": "catppuccin-mocha",
+    "workbench.settings.applyToAllProfiles": [],
+    "workbench.activityBar.location": "hidden",
+    // "workbench.colorCustomizations": {
+    //     // "tab.activeBackground": "#1a283b57",
+    //     // "tab.activeBorder": "default",
+    //     // "tab.activeBorderTop": "default",
+    //     // "tab.activeForeground": "#ffffff"
+    //     "sideBar.border": "#00000000",
+    //     "statusBar.border": "#00000000",
+    //     "terminal.border": "#00000000",
+    //     "panel.border": "#00000000",
+    //     "activityBar.border": "#00000000",
+    //     "activityBar.activeBorder": "#00000000",
+    //     "list.focusAndSelectionOutline": "#00000000",
+    //     "editorIndentGuide.activeBackground": "#00000000",
+    //     "editorGroupHeader.tabsBackground": "#00000000",
+    //     "sideBar.background": "#00000000",
+    //     "sideBarSectionHeader.border": "#00000000",
+    //     "sideBarSectionHeader.background": "#00000000",
+    //     "editor.background": "#00000000",
+    //     "editorIndentGuide.background": "#00000000",
+    //     "peekViewEditor.background": "#00000000",
+    //     "peekViewEditorGutter.background": "#00000000",
+    //     "peekViewTitle.background": "#00000000",
+    //     "peekViewResult.background": "#00000000",
+    //     "tab.border": "#00000000",
+    //     "tab.activeModifiedBorder": "#00000000",
+    //     "tab.inactiveModifiedBorder": "#00000000",
+    //     "tab.activeBackground": "#00000000",
+    //     "tab.inactiveBackground": "#00000000",
+    //     "tab.lastPinnedBorder": "#00000000",
+    //     "editorOverviewRuler.border": "#00000000",
+    //     "statusBar.background": "#00000000",
+    //     "statusBar.debuggingBackground": "#00000000",
+    //     "statusBar.noFolderBackground": "#00000000",
+    //     "statusBar.focusBorder": "#00000000",
+    //     "statusBarItem.activeBackground": "#00000000",
+    //     "widget.shadow": "#00000000",
+    //     "focusBorder": "#00000000",
+    //     "tree.indentGuidesStroke": "#00000000",
+    //     "panel.background": "#00000000",
+    //     "activityBar.background": "#00000000",
+    //     "activityBar.dropBorder": "#00000000",
+    //     "peekViewEditor.matchHighlightBackground": "#00000000",
+    //     "peekViewEditor.matchHighlightBorder": "#00000000",
+    //     "titleBar.activeBackground": "#0C1125",
+    //     "titleBar.inactiveBackground": "#0C1125",
+    //     "activityBarBadge.background": "#0C1125",
+    //     "editorWidget.background": "#0C1125",
+    //     "settings.dropdownBackground": "#0C1125",
+    //     "input.background": "#0C1125",
+    //     "badge.background": "#0C1125",
+    //     "activityBar.inactiveForeground": "#01589b99",
+    //     "button.background": "#01589b99",
+    //     "panelTitle.inactiveForeground": "#01589b99",
+    //     "editorLineNumber.foreground": "#01589b99",
+    //     "editorSuggestWidget.border": "#01589b99",
+    //     "list.hoverBackground": "#01589b99",
+    //     "list.inactiveSelectionBackground": "#01589b99",
+    //     "list.activeSelectionBackground": "#01589b99",
+    //     "input.border": "#01589b99",
+    //     "editorLineNumber.activeForeground": "#1979c2",
+    //     "editorWidget.border": "#1979c2",
+    //     "peekView.border": "#1979c2",
+    //     "statusBar.foreground": "#1979c2",
+    //     "activityBar.foreground": "#29B6F6",
+    //     "activityBarBadge.foreground": "#29B6F6",
+    //     "sideBarSectionHeader.foreground": "#29B6F6",
+    //     "sideBarTitle.foreground": "#29B6F6",
+    //     "tab.activeBorder": "#29B6F6",
+    //     "icon.foreground": "#29B6F6",
+    //     "badge.foreground": "#29B6F6",
+    //     "list.focusOutline": "#29B6F6",
+    //     "panelTitle.activeForeground": "#29B6F6",
+    //     "panelTitle.activeBorder": "#29B6F6",
+    //     "titleBar.activeForeground": "#29B6F6",
+    //     "sideBar.foreground": "#81bae6",
+    //     "gitDecoration.modifiedResourceForeground": "#81bae6",
+    //     "gitDecoration.untrackedResourceForeground": "#81bae6",
+    //     "gitDecoration.ignoredResourceForeground": "#81bae6",
+    //     "gitDecoration.addedResourceForeground": "#81bae6",
+    //     "gitDecoration.renamedResourceForeground": "#81bae6",
+    //     "tab.activeBorderTop": "#00000000",
+    //     "editorGroupHeader.tabsBorder": "#00000000"
+    // },
+    // Apc plugin settings
+    "apc.listRow": {
+        "height": 28,
+        "fontSize": 14
+    },
+    "apc.sidebar.titlebar": {
+        "fontSize": 0
+    },
+    "apc.activityBar": {
+        "position": "bottom",
+        "size": 20
+    },
+    "apc.statusBar": {
+        "position": "editor-bottom",
+        "height": 20,
+        "fontSize": 10
+    },
+    // Linting and tools
+    "eslint.alwaysShowStatus": true,
+    "eslint.lintTask.enable": true,
+    "eslint.lintTask.options": ". --ext .ts --ext .tsx",
+    "errorLens.excludeBySource": [
+        "ts(1239)"
+    ],
+    // Explorer
+    "explorer.decorations.badges": false,
+    "explorer.fileNesting.expand": false,
+    "explorer.decorations.colors": true,
+    // Search settings
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/bower_components": true,
+        "**/*.code-search": true
+    },
+    // Misc settings
+    "security.workspace.trust.banner": "always",
+    "gitblame.statusBarMessageClickAction": "Open tool URL",
+    "chat.editor.fontSize": 16,
+    "cursor.cpp.disabledLanguages": [
+        "scminput",
+        "yaml"
+    ],
+    "editor.unicodeHighlight.allowedCharacters": {
+        "'": true
+    },
+    // Breadcrumbs
+    "breadcrumbs.enabled": false,
+    "diffEditor.renderSideBySide": true
+}
